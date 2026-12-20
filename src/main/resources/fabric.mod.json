@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "autoglass",
+  "version": "${version}",
+  "name": "AutoGlass Villager Trader (Fast)",
+  "description": "Fast Recipe-Book Shift-Click crafting for Glass Panes & Emerald Blocks, rapid Villager trading, and automatic Chest deposit.",
+  "authors": [
+    "Custom Mod"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.autoglass.AutoGlassClientMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
